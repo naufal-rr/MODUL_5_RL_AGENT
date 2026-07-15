@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+**/.venv/
+**/venv/
+**/env/
+
+# Rahasia dan API key
+.env
+.env.*
+*.key
+secrets.json
+
+# Model AI besar
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+
+# Cache
+.cache/
+**/.cache/
+huggingface/
+
+# Editor dan sistem
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# File sementara
+*.tmp
+*.log
